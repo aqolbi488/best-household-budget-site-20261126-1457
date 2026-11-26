@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HearthLedger — household budget</title>
+<meta name="description" content="HearthLedger: a household budget site with monthly budgets, a transaction ledger, bills, savings goals and reports.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="#/">
+    <svg class="brand-mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect x="2" y="6" width="28" height="22" rx="4" fill="#0f766e"/><path d="M8 20h16M8 15h10M8 25h13" stroke="#fef3c7" stroke-width="2.4" stroke-linecap="round"/><path d="M4 8l12-6 12 6" fill="none" stroke="#b45309" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>Hearth<strong>Ledger</strong></span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#/">Dashboard</a>
+    <a href="#/budgets">Budgets</a>
+    <a href="#/transactions">Transactions</a>
+    <a href="#/bills">Bills</a>
+    <a href="#/goals">Goals</a>
+    <a href="#/reports">Reports</a>
+    <a href="#/planner">Planner</a>
+  </nav>
+</header>
+
+<main id="app" class="wrap"></main>
+
+<footer class="site-foot wrap">
+  <p>HearthLedger keeps one household's money in one place: budgets, ledger, bills, goals and reports. Figures shown are the Hartley household's November 2026 month, kept in the browser — add a transaction and every total updates.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
